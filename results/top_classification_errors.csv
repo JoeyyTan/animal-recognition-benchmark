@@ -1,0 +1,21 @@
+configuration,true_category,predicted_category,error_count
+Animals-10 — CNN,cow,sheep,26
+Oxford-IIIT Pet — Traditional CV,Siamese,chihuahua,26
+Animals-10 — Traditional CV,elephant,horse,25
+Oxford-IIIT Pet — Traditional CV,shiba_inu,chihuahua,25
+Animals-10 — Traditional CV,horse,cow,24
+Oxford-IIIT Pet — CNN,Bengal,Maine_Coon,24
+Oxford-IIIT Pet — Traditional CV,beagle,shiba_inu,23
+Oxford-IIIT Pet — CNN,pug,Siamese,23
+Oxford-IIIT Pet — Traditional CV,beagle,pug,22
+Oxford-IIIT Pet — CNN,chihuahua,Sphynx,21
+Animals-10 — Traditional CV,spider,squirrel,20
+Animals-10 — Traditional CV,sheep,cow,20
+Animals-10 — CNN,cat,dog,20
+Animals-10 — CNN,butterfly,spider,19
+Oxford-IIIT Pet — Traditional CV,samoyed,chihuahua,19
+Animals-10 — Traditional CV,cat,sheep,18
+Animals-10 — CNN,elephant,sheep,18
+Oxford-IIIT Pet — CNN,Maine_Coon,Sphynx,18
+Animals-10 — CNN,dog,cat,17
+Oxford-IIIT Pet — CNN,British_Shorthair,Sphynx,16

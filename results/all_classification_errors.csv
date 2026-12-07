@@ -1,0 +1,361 @@
+configuration,true_category,predicted_category,error_count
+Animals-10 — Traditional CV,dog,horse,8
+Animals-10 — Traditional CV,dog,elephant,3
+Animals-10 — Traditional CV,dog,butterfly,11
+Animals-10 — Traditional CV,dog,chicken,6
+Animals-10 — Traditional CV,dog,cat,8
+Animals-10 — Traditional CV,dog,cow,12
+Animals-10 — Traditional CV,dog,sheep,11
+Animals-10 — Traditional CV,dog,spider,5
+Animals-10 — Traditional CV,dog,squirrel,7
+Animals-10 — Traditional CV,horse,dog,2
+Animals-10 — Traditional CV,horse,elephant,10
+Animals-10 — Traditional CV,horse,butterfly,8
+Animals-10 — Traditional CV,horse,chicken,8
+Animals-10 — Traditional CV,horse,cat,1
+Animals-10 — Traditional CV,horse,cow,24
+Animals-10 — Traditional CV,horse,sheep,11
+Animals-10 — Traditional CV,horse,spider,3
+Animals-10 — Traditional CV,horse,squirrel,4
+Animals-10 — Traditional CV,elephant,dog,6
+Animals-10 — Traditional CV,elephant,horse,25
+Animals-10 — Traditional CV,elephant,butterfly,3
+Animals-10 — Traditional CV,elephant,chicken,7
+Animals-10 — Traditional CV,elephant,cat,4
+Animals-10 — Traditional CV,elephant,cow,10
+Animals-10 — Traditional CV,elephant,sheep,16
+Animals-10 — Traditional CV,elephant,spider,3
+Animals-10 — Traditional CV,elephant,squirrel,7
+Animals-10 — Traditional CV,butterfly,dog,11
+Animals-10 — Traditional CV,butterfly,horse,4
+Animals-10 — Traditional CV,butterfly,elephant,0
+Animals-10 — Traditional CV,butterfly,chicken,5
+Animals-10 — Traditional CV,butterfly,cat,2
+Animals-10 — Traditional CV,butterfly,cow,8
+Animals-10 — Traditional CV,butterfly,sheep,4
+Animals-10 — Traditional CV,butterfly,spider,14
+Animals-10 — Traditional CV,butterfly,squirrel,14
+Animals-10 — Traditional CV,chicken,dog,4
+Animals-10 — Traditional CV,chicken,horse,9
+Animals-10 — Traditional CV,chicken,elephant,5
+Animals-10 — Traditional CV,chicken,butterfly,5
+Animals-10 — Traditional CV,chicken,cat,4
+Animals-10 — Traditional CV,chicken,cow,5
+Animals-10 — Traditional CV,chicken,sheep,14
+Animals-10 — Traditional CV,chicken,spider,6
+Animals-10 — Traditional CV,chicken,squirrel,15
+Animals-10 — Traditional CV,cat,dog,16
+Animals-10 — Traditional CV,cat,horse,5
+Animals-10 — Traditional CV,cat,elephant,3
+Animals-10 — Traditional CV,cat,butterfly,3
+Animals-10 — Traditional CV,cat,chicken,3
+Animals-10 — Traditional CV,cat,cow,8
+Animals-10 — Traditional CV,cat,sheep,18
+Animals-10 — Traditional CV,cat,spider,7
+Animals-10 — Traditional CV,cat,squirrel,3
+Animals-10 — Traditional CV,cow,dog,7
+Animals-10 — Traditional CV,cow,horse,16
+Animals-10 — Traditional CV,cow,elephant,7
+Animals-10 — Traditional CV,cow,butterfly,1
+Animals-10 — Traditional CV,cow,chicken,9
+Animals-10 — Traditional CV,cow,cat,3
+Animals-10 — Traditional CV,cow,sheep,18
+Animals-10 — Traditional CV,cow,spider,1
+Animals-10 — Traditional CV,cow,squirrel,10
+Animals-10 — Traditional CV,sheep,dog,4
+Animals-10 — Traditional CV,sheep,horse,9
+Animals-10 — Traditional CV,sheep,elephant,7
+Animals-10 — Traditional CV,sheep,butterfly,1
+Animals-10 — Traditional CV,sheep,chicken,11
+Animals-10 — Traditional CV,sheep,cat,3
+Animals-10 — Traditional CV,sheep,cow,20
+Animals-10 — Traditional CV,sheep,spider,5
+Animals-10 — Traditional CV,sheep,squirrel,7
+Animals-10 — Traditional CV,spider,dog,2
+Animals-10 — Traditional CV,spider,horse,8
+Animals-10 — Traditional CV,spider,elephant,3
+Animals-10 — Traditional CV,spider,butterfly,4
+Animals-10 — Traditional CV,spider,chicken,5
+Animals-10 — Traditional CV,spider,cat,0
+Animals-10 — Traditional CV,spider,cow,0
+Animals-10 — Traditional CV,spider,sheep,4
+Animals-10 — Traditional CV,spider,squirrel,20
+Animals-10 — Traditional CV,squirrel,dog,9
+Animals-10 — Traditional CV,squirrel,horse,4
+Animals-10 — Traditional CV,squirrel,elephant,14
+Animals-10 — Traditional CV,squirrel,butterfly,5
+Animals-10 — Traditional CV,squirrel,chicken,6
+Animals-10 — Traditional CV,squirrel,cat,7
+Animals-10 — Traditional CV,squirrel,cow,12
+Animals-10 — Traditional CV,squirrel,sheep,13
+Animals-10 — Traditional CV,squirrel,spider,8
+Animals-10 — CNN,dog,horse,8
+Animals-10 — CNN,dog,elephant,5
+Animals-10 — CNN,dog,butterfly,3
+Animals-10 — CNN,dog,chicken,5
+Animals-10 — CNN,dog,cat,17
+Animals-10 — CNN,dog,cow,4
+Animals-10 — CNN,dog,sheep,16
+Animals-10 — CNN,dog,spider,9
+Animals-10 — CNN,dog,squirrel,5
+Animals-10 — CNN,horse,dog,3
+Animals-10 — CNN,horse,elephant,9
+Animals-10 — CNN,horse,butterfly,2
+Animals-10 — CNN,horse,chicken,6
+Animals-10 — CNN,horse,cat,0
+Animals-10 — CNN,horse,cow,15
+Animals-10 — CNN,horse,sheep,13
+Animals-10 — CNN,horse,spider,1
+Animals-10 — CNN,horse,squirrel,3
+Animals-10 — CNN,elephant,dog,3
+Animals-10 — CNN,elephant,horse,10
+Animals-10 — CNN,elephant,butterfly,0
+Animals-10 — CNN,elephant,chicken,1
+Animals-10 — CNN,elephant,cat,6
+Animals-10 — CNN,elephant,cow,11
+Animals-10 — CNN,elephant,sheep,18
+Animals-10 — CNN,elephant,spider,5
+Animals-10 — CNN,elephant,squirrel,5
+Animals-10 — CNN,butterfly,dog,4
+Animals-10 — CNN,butterfly,horse,1
+Animals-10 — CNN,butterfly,elephant,0
+Animals-10 — CNN,butterfly,chicken,7
+Animals-10 — CNN,butterfly,cat,4
+Animals-10 — CNN,butterfly,cow,1
+Animals-10 — CNN,butterfly,sheep,3
+Animals-10 — CNN,butterfly,spider,19
+Animals-10 — CNN,butterfly,squirrel,3
+Animals-10 — CNN,chicken,dog,8
+Animals-10 — CNN,chicken,horse,3
+Animals-10 — CNN,chicken,elephant,0
+Animals-10 — CNN,chicken,butterfly,4
+Animals-10 — CNN,chicken,cat,5
+Animals-10 — CNN,chicken,cow,5
+Animals-10 — CNN,chicken,sheep,8
+Animals-10 — CNN,chicken,spider,8
+Animals-10 — CNN,chicken,squirrel,13
+Animals-10 — CNN,cat,dog,20
+Animals-10 — CNN,cat,horse,0
+Animals-10 — CNN,cat,elephant,6
+Animals-10 — CNN,cat,butterfly,0
+Animals-10 — CNN,cat,chicken,4
+Animals-10 — CNN,cat,cow,2
+Animals-10 — CNN,cat,sheep,6
+Animals-10 — CNN,cat,spider,12
+Animals-10 — CNN,cat,squirrel,11
+Animals-10 — CNN,cow,dog,3
+Animals-10 — CNN,cow,horse,17
+Animals-10 — CNN,cow,elephant,4
+Animals-10 — CNN,cow,butterfly,5
+Animals-10 — CNN,cow,chicken,2
+Animals-10 — CNN,cow,cat,3
+Animals-10 — CNN,cow,sheep,26
+Animals-10 — CNN,cow,spider,3
+Animals-10 — CNN,cow,squirrel,4
+Animals-10 — CNN,sheep,dog,2
+Animals-10 — CNN,sheep,horse,9
+Animals-10 — CNN,sheep,elephant,6
+Animals-10 — CNN,sheep,butterfly,0
+Animals-10 — CNN,sheep,chicken,4
+Animals-10 — CNN,sheep,cat,3
+Animals-10 — CNN,sheep,cow,12
+Animals-10 — CNN,sheep,spider,6
+Animals-10 — CNN,sheep,squirrel,6
+Animals-10 — CNN,spider,dog,6
+Animals-10 — CNN,spider,horse,0
+Animals-10 — CNN,spider,elephant,1
+Animals-10 — CNN,spider,butterfly,5
+Animals-10 — CNN,spider,chicken,1
+Animals-10 — CNN,spider,cat,6
+Animals-10 — CNN,spider,cow,0
+Animals-10 — CNN,spider,sheep,7
+Animals-10 — CNN,spider,squirrel,11
+Animals-10 — CNN,squirrel,dog,9
+Animals-10 — CNN,squirrel,horse,2
+Animals-10 — CNN,squirrel,elephant,3
+Animals-10 — CNN,squirrel,butterfly,5
+Animals-10 — CNN,squirrel,chicken,6
+Animals-10 — CNN,squirrel,cat,15
+Animals-10 — CNN,squirrel,cow,3
+Animals-10 — CNN,squirrel,sheep,6
+Animals-10 — CNN,squirrel,spider,11
+Oxford-IIIT Pet — Traditional CV,shiba_inu,pug,5
+Oxford-IIIT Pet — Traditional CV,shiba_inu,samoyed,16
+Oxford-IIIT Pet — Traditional CV,shiba_inu,beagle,11
+Oxford-IIIT Pet — Traditional CV,shiba_inu,chihuahua,25
+Oxford-IIIT Pet — Traditional CV,shiba_inu,Sphynx,4
+Oxford-IIIT Pet — Traditional CV,shiba_inu,British_Shorthair,6
+Oxford-IIIT Pet — Traditional CV,shiba_inu,Bengal,6
+Oxford-IIIT Pet — Traditional CV,shiba_inu,Maine_Coon,2
+Oxford-IIIT Pet — Traditional CV,shiba_inu,Siamese,5
+Oxford-IIIT Pet — Traditional CV,pug,shiba_inu,11
+Oxford-IIIT Pet — Traditional CV,pug,samoyed,6
+Oxford-IIIT Pet — Traditional CV,pug,beagle,7
+Oxford-IIIT Pet — Traditional CV,pug,chihuahua,6
+Oxford-IIIT Pet — Traditional CV,pug,Sphynx,13
+Oxford-IIIT Pet — Traditional CV,pug,British_Shorthair,2
+Oxford-IIIT Pet — Traditional CV,pug,Bengal,14
+Oxford-IIIT Pet — Traditional CV,pug,Maine_Coon,8
+Oxford-IIIT Pet — Traditional CV,pug,Siamese,4
+Oxford-IIIT Pet — Traditional CV,samoyed,shiba_inu,13
+Oxford-IIIT Pet — Traditional CV,samoyed,pug,3
+Oxford-IIIT Pet — Traditional CV,samoyed,beagle,5
+Oxford-IIIT Pet — Traditional CV,samoyed,chihuahua,19
+Oxford-IIIT Pet — Traditional CV,samoyed,Sphynx,4
+Oxford-IIIT Pet — Traditional CV,samoyed,British_Shorthair,1
+Oxford-IIIT Pet — Traditional CV,samoyed,Bengal,2
+Oxford-IIIT Pet — Traditional CV,samoyed,Maine_Coon,4
+Oxford-IIIT Pet — Traditional CV,samoyed,Siamese,2
+Oxford-IIIT Pet — Traditional CV,beagle,shiba_inu,23
+Oxford-IIIT Pet — Traditional CV,beagle,pug,22
+Oxford-IIIT Pet — Traditional CV,beagle,samoyed,8
+Oxford-IIIT Pet — Traditional CV,beagle,chihuahua,7
+Oxford-IIIT Pet — Traditional CV,beagle,Sphynx,6
+Oxford-IIIT Pet — Traditional CV,beagle,British_Shorthair,6
+Oxford-IIIT Pet — Traditional CV,beagle,Bengal,5
+Oxford-IIIT Pet — Traditional CV,beagle,Maine_Coon,1
+Oxford-IIIT Pet — Traditional CV,beagle,Siamese,4
+Oxford-IIIT Pet — Traditional CV,chihuahua,shiba_inu,16
+Oxford-IIIT Pet — Traditional CV,chihuahua,pug,13
+Oxford-IIIT Pet — Traditional CV,chihuahua,samoyed,3
+Oxford-IIIT Pet — Traditional CV,chihuahua,beagle,17
+Oxford-IIIT Pet — Traditional CV,chihuahua,Sphynx,8
+Oxford-IIIT Pet — Traditional CV,chihuahua,British_Shorthair,1
+Oxford-IIIT Pet — Traditional CV,chihuahua,Bengal,10
+Oxford-IIIT Pet — Traditional CV,chihuahua,Maine_Coon,5
+Oxford-IIIT Pet — Traditional CV,chihuahua,Siamese,6
+Oxford-IIIT Pet — Traditional CV,Sphynx,shiba_inu,5
+Oxford-IIIT Pet — Traditional CV,Sphynx,pug,11
+Oxford-IIIT Pet — Traditional CV,Sphynx,samoyed,4
+Oxford-IIIT Pet — Traditional CV,Sphynx,beagle,8
+Oxford-IIIT Pet — Traditional CV,Sphynx,chihuahua,14
+Oxford-IIIT Pet — Traditional CV,Sphynx,British_Shorthair,8
+Oxford-IIIT Pet — Traditional CV,Sphynx,Bengal,7
+Oxford-IIIT Pet — Traditional CV,Sphynx,Maine_Coon,4
+Oxford-IIIT Pet — Traditional CV,Sphynx,Siamese,3
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,shiba_inu,7
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,pug,5
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,samoyed,5
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,beagle,4
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,chihuahua,6
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,Sphynx,6
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,Bengal,6
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,Maine_Coon,10
+Oxford-IIIT Pet — Traditional CV,British_Shorthair,Siamese,8
+Oxford-IIIT Pet — Traditional CV,Bengal,shiba_inu,7
+Oxford-IIIT Pet — Traditional CV,Bengal,pug,7
+Oxford-IIIT Pet — Traditional CV,Bengal,samoyed,3
+Oxford-IIIT Pet — Traditional CV,Bengal,beagle,1
+Oxford-IIIT Pet — Traditional CV,Bengal,chihuahua,3
+Oxford-IIIT Pet — Traditional CV,Bengal,Sphynx,2
+Oxford-IIIT Pet — Traditional CV,Bengal,British_Shorthair,9
+Oxford-IIIT Pet — Traditional CV,Bengal,Maine_Coon,7
+Oxford-IIIT Pet — Traditional CV,Bengal,Siamese,3
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,shiba_inu,5
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,pug,6
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,samoyed,6
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,beagle,5
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,chihuahua,6
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,Sphynx,4
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,British_Shorthair,9
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,Bengal,14
+Oxford-IIIT Pet — Traditional CV,Maine_Coon,Siamese,9
+Oxford-IIIT Pet — Traditional CV,Siamese,shiba_inu,3
+Oxford-IIIT Pet — Traditional CV,Siamese,pug,9
+Oxford-IIIT Pet — Traditional CV,Siamese,samoyed,4
+Oxford-IIIT Pet — Traditional CV,Siamese,beagle,10
+Oxford-IIIT Pet — Traditional CV,Siamese,chihuahua,26
+Oxford-IIIT Pet — Traditional CV,Siamese,Sphynx,6
+Oxford-IIIT Pet — Traditional CV,Siamese,British_Shorthair,5
+Oxford-IIIT Pet — Traditional CV,Siamese,Bengal,8
+Oxford-IIIT Pet — Traditional CV,Siamese,Maine_Coon,8
+Oxford-IIIT Pet — CNN,shiba_inu,pug,3
+Oxford-IIIT Pet — CNN,shiba_inu,samoyed,5
+Oxford-IIIT Pet — CNN,shiba_inu,beagle,12
+Oxford-IIIT Pet — CNN,shiba_inu,chihuahua,16
+Oxford-IIIT Pet — CNN,shiba_inu,Sphynx,11
+Oxford-IIIT Pet — CNN,shiba_inu,British_Shorthair,2
+Oxford-IIIT Pet — CNN,shiba_inu,Bengal,10
+Oxford-IIIT Pet — CNN,shiba_inu,Maine_Coon,10
+Oxford-IIIT Pet — CNN,shiba_inu,Siamese,5
+Oxford-IIIT Pet — CNN,pug,shiba_inu,2
+Oxford-IIIT Pet — CNN,pug,samoyed,3
+Oxford-IIIT Pet — CNN,pug,beagle,13
+Oxford-IIIT Pet — CNN,pug,chihuahua,3
+Oxford-IIIT Pet — CNN,pug,Sphynx,6
+Oxford-IIIT Pet — CNN,pug,British_Shorthair,1
+Oxford-IIIT Pet — CNN,pug,Bengal,2
+Oxford-IIIT Pet — CNN,pug,Maine_Coon,5
+Oxford-IIIT Pet — CNN,pug,Siamese,23
+Oxford-IIIT Pet — CNN,samoyed,shiba_inu,2
+Oxford-IIIT Pet — CNN,samoyed,pug,3
+Oxford-IIIT Pet — CNN,samoyed,beagle,1
+Oxford-IIIT Pet — CNN,samoyed,chihuahua,1
+Oxford-IIIT Pet — CNN,samoyed,Sphynx,9
+Oxford-IIIT Pet — CNN,samoyed,British_Shorthair,9
+Oxford-IIIT Pet — CNN,samoyed,Bengal,1
+Oxford-IIIT Pet — CNN,samoyed,Maine_Coon,7
+Oxford-IIIT Pet — CNN,samoyed,Siamese,4
+Oxford-IIIT Pet — CNN,beagle,shiba_inu,5
+Oxford-IIIT Pet — CNN,beagle,pug,6
+Oxford-IIIT Pet — CNN,beagle,samoyed,3
+Oxford-IIIT Pet — CNN,beagle,chihuahua,4
+Oxford-IIIT Pet — CNN,beagle,Sphynx,6
+Oxford-IIIT Pet — CNN,beagle,British_Shorthair,2
+Oxford-IIIT Pet — CNN,beagle,Bengal,6
+Oxford-IIIT Pet — CNN,beagle,Maine_Coon,5
+Oxford-IIIT Pet — CNN,beagle,Siamese,6
+Oxford-IIIT Pet — CNN,chihuahua,shiba_inu,6
+Oxford-IIIT Pet — CNN,chihuahua,pug,7
+Oxford-IIIT Pet — CNN,chihuahua,samoyed,0
+Oxford-IIIT Pet — CNN,chihuahua,beagle,14
+Oxford-IIIT Pet — CNN,chihuahua,Sphynx,21
+Oxford-IIIT Pet — CNN,chihuahua,British_Shorthair,8
+Oxford-IIIT Pet — CNN,chihuahua,Bengal,7
+Oxford-IIIT Pet — CNN,chihuahua,Maine_Coon,8
+Oxford-IIIT Pet — CNN,chihuahua,Siamese,16
+Oxford-IIIT Pet — CNN,Sphynx,shiba_inu,2
+Oxford-IIIT Pet — CNN,Sphynx,pug,3
+Oxford-IIIT Pet — CNN,Sphynx,samoyed,6
+Oxford-IIIT Pet — CNN,Sphynx,beagle,7
+Oxford-IIIT Pet — CNN,Sphynx,chihuahua,9
+Oxford-IIIT Pet — CNN,Sphynx,British_Shorthair,8
+Oxford-IIIT Pet — CNN,Sphynx,Bengal,2
+Oxford-IIIT Pet — CNN,Sphynx,Maine_Coon,4
+Oxford-IIIT Pet — CNN,Sphynx,Siamese,11
+Oxford-IIIT Pet — CNN,British_Shorthair,shiba_inu,0
+Oxford-IIIT Pet — CNN,British_Shorthair,pug,2
+Oxford-IIIT Pet — CNN,British_Shorthair,samoyed,3
+Oxford-IIIT Pet — CNN,British_Shorthair,beagle,1
+Oxford-IIIT Pet — CNN,British_Shorthair,chihuahua,0
+Oxford-IIIT Pet — CNN,British_Shorthair,Sphynx,16
+Oxford-IIIT Pet — CNN,British_Shorthair,Bengal,3
+Oxford-IIIT Pet — CNN,British_Shorthair,Maine_Coon,12
+Oxford-IIIT Pet — CNN,British_Shorthair,Siamese,7
+Oxford-IIIT Pet — CNN,Bengal,shiba_inu,1
+Oxford-IIIT Pet — CNN,Bengal,pug,1
+Oxford-IIIT Pet — CNN,Bengal,samoyed,2
+Oxford-IIIT Pet — CNN,Bengal,beagle,3
+Oxford-IIIT Pet — CNN,Bengal,chihuahua,1
+Oxford-IIIT Pet — CNN,Bengal,Sphynx,5
+Oxford-IIIT Pet — CNN,Bengal,British_Shorthair,2
+Oxford-IIIT Pet — CNN,Bengal,Maine_Coon,24
+Oxford-IIIT Pet — CNN,Bengal,Siamese,2
+Oxford-IIIT Pet — CNN,Maine_Coon,shiba_inu,6
+Oxford-IIIT Pet — CNN,Maine_Coon,pug,2
+Oxford-IIIT Pet — CNN,Maine_Coon,samoyed,1
+Oxford-IIIT Pet — CNN,Maine_Coon,beagle,7
+Oxford-IIIT Pet — CNN,Maine_Coon,chihuahua,2
+Oxford-IIIT Pet — CNN,Maine_Coon,Sphynx,18
+Oxford-IIIT Pet — CNN,Maine_Coon,British_Shorthair,12
+Oxford-IIIT Pet — CNN,Maine_Coon,Bengal,13
+Oxford-IIIT Pet — CNN,Maine_Coon,Siamese,4
+Oxford-IIIT Pet — CNN,Siamese,shiba_inu,1
+Oxford-IIIT Pet — CNN,Siamese,pug,6
+Oxford-IIIT Pet — CNN,Siamese,samoyed,2
+Oxford-IIIT Pet — CNN,Siamese,beagle,4
+Oxford-IIIT Pet — CNN,Siamese,chihuahua,3
+Oxford-IIIT Pet — CNN,Siamese,Sphynx,11
+Oxford-IIIT Pet — CNN,Siamese,British_Shorthair,7
+Oxford-IIIT Pet — CNN,Siamese,Bengal,2
+Oxford-IIIT Pet — CNN,Siamese,Maine_Coon,6
