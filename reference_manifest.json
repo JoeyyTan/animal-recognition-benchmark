@@ -1,0 +1,1424 @@
+{
+  "description": "Read-only reference snapshot taken before notebook refactoring. Source CSV values retain full precision; timing is environment dependent.",
+  "created_utc": "2026-12-07T18:44:45.643467+00:00",
+  "protected_artifacts": {
+    "results/all_classification_errors.csv": {
+      "sha256": "60da19ca7cdacf71af80434a34fe33ea8b45b3c5437c68ce04dd163a574ff0da",
+      "bytes": 16232,
+      "columns": [
+        "configuration",
+        "true_category",
+        "predicted_category",
+        "error_count"
+      ],
+      "rows": 360
+    },
+    "results/animals10_cnn_baseline_history.csv": {
+      "sha256": "2564333e2635539e735f6f85986a87790751a958f839467ea3f0d2069294a6b2",
+      "bytes": 2937,
+      "columns": [
+        "epoch",
+        "train_loss",
+        "train_accuracy",
+        "val_loss",
+        "val_accuracy",
+        "val_precision",
+        "val_recall",
+        "val_f1",
+        "epoch_time"
+      ],
+      "rows": 20
+    },
+    "results/animals10_cnn_classification_report.csv": {
+      "sha256": "82ea31af42d2d21582c0f41c9add56b95dab62d7fbf11f8c6081d442afc1547a",
+      "bytes": 771,
+      "columns": [
+        "",
+        "precision",
+        "recall",
+        "f1-score",
+        "support"
+      ],
+      "rows": 13
+    },
+    "results/animals10_cnn_confusion_matrix.csv": {
+      "sha256": "0ac9fd90f71e7132a10a6d985fea528cff97c2276600397f9d6a0eeb5814fe4f",
+      "bytes": 363,
+      "columns": [
+        "",
+        "dog",
+        "horse",
+        "elephant",
+        "butterfly",
+        "chicken",
+        "cat",
+        "cow",
+        "sheep",
+        "spider",
+        "squirrel"
+      ],
+      "rows": 10
+    },
+    "results/animals10_cnn_test_cm.png": {
+      "sha256": "02f7cfb1654629e4cbb478a3f96c540b736b847821d3dd53de1695d8ae627a01",
+      "bytes": 234052
+    },
+    "results/animals10_cnn_test_predictions.csv": {
+      "sha256": "20bda32ebb3486bb7af5694187a99c07e0c42789097e1642f846f446a2492231",
+      "bytes": 22937,
+      "columns": [
+        "true_label",
+        "predicted_label",
+        "true_category",
+        "predicted_category",
+        "correct"
+      ],
+      "rows": 1000
+    },
+    "results/animals10_traditional_classification_report.csv": {
+      "sha256": "44aec38653b2ae4da4800afee6a4d2ffc1c3548560b8fd5030ed8f41edf9b300",
+      "bytes": 772,
+      "columns": [
+        "",
+        "precision",
+        "recall",
+        "f1-score",
+        "support"
+      ],
+      "rows": 13
+    },
+    "results/animals10_traditional_confusion_matrix.csv": {
+      "sha256": "8b9d09d7a50d299de2d875051e920ecab3ffb7ed881ee77ace08761bffc2cf1a",
+      "bytes": 370,
+      "columns": [
+        "",
+        "dog",
+        "horse",
+        "elephant",
+        "butterfly",
+        "chicken",
+        "cat",
+        "cow",
+        "sheep",
+        "spider",
+        "squirrel"
+      ],
+      "rows": 10
+    },
+    "results/animals10_traditional_test_cm.png": {
+      "sha256": "9de340e27db47640f146dc2a59efa293377e94072027d16168fe3af27c58a4f4",
+      "bytes": 232029
+    },
+    "results/class_level_comparison.csv": {
+      "sha256": "ab76b13109d620aab584bc31678301f45d1342b7b03f2e4c5cd7cff364029157",
+      "bytes": 3196,
+      "columns": [
+        "category",
+        "precision",
+        "recall",
+        "f1-score",
+        "support",
+        "dataset",
+        "method"
+      ],
+      "rows": 40
+    },
+    "results/class_level_improvement_comparison.png": {
+      "sha256": "fce94628e0d902d60ff6b5e00363b3f5847efa5f3251bfa26651ec201333fcf0",
+      "bytes": 171475
+    },
+    "results/class_level_improvements.csv": {
+      "sha256": "52c636e723e325076d78013811998e5275b242ccd1496f3f6b5565fad53e29dc",
+      "bytes": 1620,
+      "columns": [
+        "dataset",
+        "category",
+        "CNN",
+        "SIFT-BoW-SVM",
+        "improvement_pp"
+      ],
+      "rows": 20
+    },
+    "results/class_level_performance_comparison.png": {
+      "sha256": "da7f7c2ebf549882cc73a4c8230bbced4e3e57e53d93bd2aeb5bfc2823b86682",
+      "bytes": 149536
+    },
+    "results/cnn_all_learning_histories.csv": {
+      "sha256": "47e29e664dc1222b3c5504ab31d305ac9a845e676e7a5fce520210e50d592585",
+      "bytes": 77762,
+      "columns": [
+        "epoch",
+        "train_loss",
+        "train_accuracy",
+        "val_loss",
+        "val_accuracy",
+        "val_precision",
+        "val_recall",
+        "val_f1",
+        "epoch_time",
+        "dataset",
+        "experiment"
+      ],
+      "rows": 460
+    },
+    "results/cnn_baseline_results.csv": {
+      "sha256": "8fa5478e7b1cffcc316200aa7887e736a3270d8ab2876855859bdc38bcc4ba6f",
+      "bytes": 428,
+      "columns": [
+        "epoch",
+        "train_loss",
+        "train_accuracy",
+        "val_loss",
+        "val_accuracy",
+        "val_precision",
+        "val_recall",
+        "val_f1",
+        "epoch_time",
+        "dataset"
+      ],
+      "rows": 2
+    },
+    "results/cnn_best_configurations.csv": {
+      "sha256": "376b350570869bb8565032663d9e7cb9f9ff641ebe958776ede622d4878e74e5",
+      "bytes": 405,
+      "columns": [
+        "dataset",
+        "experiment",
+        "learning_rate",
+        "hidden_size",
+        "dropout",
+        "batch_size",
+        "epochs",
+        "best_epoch",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "training_time"
+      ],
+      "rows": 2
+    },
+    "results/cnn_hyperparameter_comparison.png": {
+      "sha256": "9d669f370cfc5bb1f24ccb926b17e08104fc9f77e489c0e8adda32ec96752261",
+      "bytes": 564273
+    },
+    "results/cnn_hyperparameter_results.csv": {
+      "sha256": "de67f01af5e9b0c39da895deaa6a0ec3510416475ad6c7f4bfd1fe2fe5655c3b",
+      "bytes": 3265,
+      "columns": [
+        "dataset",
+        "experiment",
+        "learning_rate",
+        "hidden_size",
+        "dropout",
+        "batch_size",
+        "epochs",
+        "best_epoch",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "training_time"
+      ],
+      "rows": 22
+    },
+    "results/cnn_hyperparameter_sensitivity.png": {
+      "sha256": "73b581ee9321ed6d530a28bdab9bb4904cdd3822566e4315fae6d8a9d1d8218b",
+      "bytes": 130406
+    },
+    "results/cnn_learning_curves.png": {
+      "sha256": "c7f2e28f05091c6e6df09743342e037f5877fbc42db045199669b4d628c47373",
+      "bytes": 258696
+    },
+    "results/cnn_test_results.csv": {
+      "sha256": "40717d188c9a82095e123ea56485a546c934645331df2eabe99c392b98b2ccdb",
+      "bytes": 249,
+      "columns": [
+        "dataset",
+        "method",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "loss"
+      ],
+      "rows": 2
+    },
+    "results/computational_efficiency_comparison.csv": {
+      "sha256": "d94b34768140eac972771fe5826c76dc4f823087082ac9cf3b8d8e5fae9983a9",
+      "bytes": 289,
+      "columns": [
+        "dataset",
+        "method",
+        "training_time",
+        "timing_scope"
+      ],
+      "rows": 4
+    },
+    "results/confusion_matrix_comparison.png": {
+      "sha256": "b8d5fb457677e0248605b6470d5793e37e238b5a283c62671827aa8b651b4065",
+      "bytes": 858220
+    },
+    "results/final_experimental_summary.csv": {
+      "sha256": "51965c59e553eb7666b141ce6e621e9d77484514323f8483754c7af6e0a3af48",
+      "bytes": 669,
+      "columns": [
+        "dataset",
+        "method",
+        "accuracy_val",
+        "accuracy_test",
+        "f1_val",
+        "f1_test",
+        "f1_gap_pp",
+        "training_time",
+        "timing_scope"
+      ],
+      "rows": 4
+    },
+    "results/final_method_comparison.csv": {
+      "sha256": "ae68149a35eb0f720b4fdf959d68f7c4653bedd0c928b9d687eafc468fbee850",
+      "bytes": 388,
+      "columns": [
+        "dataset",
+        "method",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1"
+      ],
+      "rows": 4
+    },
+    "results/final_performance_comparison.png": {
+      "sha256": "0bcd07586f21bf9f3b3663423f4ab513ea75f632e2537057ae6e9eddcc1bcd3f",
+      "bytes": 274237
+    },
+    "results/generalisation_comparison.csv": {
+      "sha256": "130a8554a9e1d3a3546699183bb7ed4690c813f6b9dc5a87d9408e1b480e8069",
+      "bytes": 936,
+      "columns": [
+        "dataset",
+        "method",
+        "accuracy_val",
+        "precision_val",
+        "recall_val",
+        "f1_val",
+        "accuracy_test",
+        "precision_test",
+        "recall_test",
+        "f1_test",
+        "accuracy_gap_pp",
+        "f1_gap_pp"
+      ],
+      "rows": 4
+    },
+    "results/generalisation_gap_comparison.png": {
+      "sha256": "c2a5dd5bbcd511ef67c0f721f21d04481a1e047e1de2358cf773feb8752b2c44",
+      "bytes": 89916
+    },
+    "results/learning_curve.png": {
+      "sha256": "dd8dfe8897cae04a53f7caabd88817271dfcbe0c046665955cd921253623a640",
+      "bytes": 77230
+    },
+    "results/method_performance_improvements.csv": {
+      "sha256": "f2a202acc4ff7fdb424f03e5794774b088223a6102ce300b58d6ae385eaa36f2",
+      "bytes": 757,
+      "columns": [
+        "dataset",
+        "metric",
+        "traditional_score",
+        "cnn_score",
+        "absolute_improvement_pp",
+        "relative_improvement_pct"
+      ],
+      "rows": 8
+    },
+    "results/pets_cnn_baseline_history.csv": {
+      "sha256": "05c042aa9545607ab6615efd90f8b06aacbe5b185fd6240e3ee27cdd2896200b",
+      "bytes": 2935,
+      "columns": [
+        "epoch",
+        "train_loss",
+        "train_accuracy",
+        "val_loss",
+        "val_accuracy",
+        "val_precision",
+        "val_recall",
+        "val_f1",
+        "epoch_time"
+      ],
+      "rows": 20
+    },
+    "results/pets_cnn_classification_report.csv": {
+      "sha256": "5fe5a229dabf075ec0c82033f8cd110a33c8e81e84607cdb74f004ec88e61b2f",
+      "bytes": 749,
+      "columns": [
+        "",
+        "precision",
+        "recall",
+        "f1-score",
+        "support"
+      ],
+      "rows": 13
+    },
+    "results/pets_cnn_confusion_matrix.csv": {
+      "sha256": "2875cf01ea47347bd73d95c933b5623aa569fe0b01784a852257767cf4978246",
+      "bytes": 409,
+      "columns": [
+        "",
+        "shiba_inu",
+        "pug",
+        "samoyed",
+        "beagle",
+        "chihuahua",
+        "Sphynx",
+        "British_Shorthair",
+        "Bengal",
+        "Maine_Coon",
+        "Siamese"
+      ],
+      "rows": 10
+    },
+    "results/pets_cnn_test_cm.png": {
+      "sha256": "cc21dd125735a03ea0cbbc3642a748acc7f53692bf01e3510675451377f1ad5e",
+      "bytes": 258580
+    },
+    "results/pets_cnn_test_predictions.csv": {
+      "sha256": "9496af0d18716a54938b857de5f9b08fa6b749845ffa19468ae52fe4ce549422",
+      "bytes": 27560,
+      "columns": [
+        "true_label",
+        "predicted_label",
+        "true_category",
+        "predicted_category",
+        "correct"
+      ],
+      "rows": 1000
+    },
+    "results/pets_traditional_classification_report.csv": {
+      "sha256": "d9de61088ac1b86f5396a362c0e5b138772e52ae7ef9b7061d04e6fadc4aefc9",
+      "bytes": 796,
+      "columns": [
+        "",
+        "precision",
+        "recall",
+        "f1-score",
+        "support"
+      ],
+      "rows": 13
+    },
+    "results/pets_traditional_confusion_matrix.csv": {
+      "sha256": "33b2c112d03cd6c81ac51dca1c2d7e6893f13e51f7116c95f2f9d26780104c58",
+      "bytes": 411,
+      "columns": [
+        "",
+        "shiba_inu",
+        "pug",
+        "samoyed",
+        "beagle",
+        "chihuahua",
+        "Sphynx",
+        "British_Shorthair",
+        "Bengal",
+        "Maine_Coon",
+        "Siamese"
+      ],
+      "rows": 10
+    },
+    "results/pets_traditional_test_cm.png": {
+      "sha256": "83cab5605b798e1286663c0f82cfd9257ea6bf14cbd3384f7255eb964c465bec",
+      "bytes": 261680
+    },
+    "results/sift_keypoints.png": {
+      "sha256": "f4b80eea027181767a49f9e207bdb098623f5d7a71394e63cedc12d0fd0787f9",
+      "bytes": 367084
+    },
+    "results/top_classification_errors.csv": {
+      "sha256": "026c155d73a380cb6096323e1c0597aba7002af1700e7ddedaa130665db16194",
+      "bytes": 952,
+      "columns": [
+        "configuration",
+        "true_category",
+        "predicted_category",
+        "error_count"
+      ],
+      "rows": 20
+    },
+    "results/traditional_best_configurations.csv": {
+      "sha256": "75194abc6fcc893aaeee4e9961945ae3b373d75fd8d888aa320d59e153cdd06c",
+      "bytes": 371,
+      "columns": [
+        "C",
+        "kernel",
+        "gamma",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "training_time",
+        "dataset",
+        "experiment",
+        "k"
+      ],
+      "rows": 2
+    },
+    "results/traditional_hyperparameter_comparison.png": {
+      "sha256": "37381427163bfab38ab81405a709b01e1498d0ab2a8960320334b9b6fdfd044d",
+      "bytes": 83127
+    },
+    "results/traditional_hyperparameter_results.csv": {
+      "sha256": "823275605598e9dc9b113311801ea2a14b4913566f1eea820bcf6177b5bd465f",
+      "bytes": 2696,
+      "columns": [
+        "C",
+        "kernel",
+        "gamma",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "training_time",
+        "dataset",
+        "experiment",
+        "k"
+      ],
+      "rows": 18
+    },
+    "results/traditional_test_results.csv": {
+      "sha256": "13f0bb974ff9772aca4b0e28ddc6152016034e0170e9f8b735d63d1ba70dc3aa",
+      "bytes": 316,
+      "columns": [
+        "C",
+        "kernel",
+        "gamma",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "training_time",
+        "dataset",
+        "k",
+        "split"
+      ],
+      "rows": 2
+    },
+    "dataset/splits/animals10/test.csv": {
+      "sha256": "856bf75ef599c576fa93e0203fa732bfdad0e946f8fb78068f424a68e4086389",
+      "bytes": 151046,
+      "columns": [
+        "image_path",
+        "category",
+        "label",
+        "image_hash"
+      ],
+      "rows": 1000
+    },
+    "dataset/splits/animals10/train.csv": {
+      "sha256": "e1f2460625da555428852b514d379c90f5df89b3b111fbc5ec517a14bca18136",
+      "bytes": 121504,
+      "columns": [
+        "image_path",
+        "category",
+        "label",
+        "image_hash"
+      ],
+      "rows": 800
+    },
+    "dataset/splits/animals10/val.csv": {
+      "sha256": "544222b4c634472fc78ad1950e9dc1aed8ab3040027f36d3941b1e98a6e2d702",
+      "bytes": 28717,
+      "columns": [
+        "image_path",
+        "category",
+        "label",
+        "image_hash"
+      ],
+      "rows": 190
+    },
+    "dataset/splits/oxford-IIIt/test.csv": {
+      "sha256": "ad7716b99395306e0f8ba866560e91f634f7071db8eecc1ae80367ecd950d745",
+      "bytes": 131136,
+      "columns": [
+        "image_path",
+        "category",
+        "label",
+        "partition",
+        "image_hash"
+      ],
+      "rows": 1000
+    },
+    "dataset/splits/oxford-IIIt/train.csv": {
+      "sha256": "a0c57fc767d000d936c2e00deeebb49e9171717f0b71e9cfef87ca551eccfd25",
+      "bytes": 108784,
+      "columns": [
+        "image_path",
+        "category",
+        "label",
+        "partition",
+        "image_hash"
+      ],
+      "rows": 800
+    },
+    "dataset/splits/oxford-IIIt/val.csv": {
+      "sha256": "852a7ee216ac82a4bdc2a9c56266affd04b7a4d515106f121177507ec99e49ed",
+      "bytes": 25870,
+      "columns": [
+        "image_path",
+        "category",
+        "label",
+        "partition",
+        "image_hash"
+      ],
+      "rows": 190
+    },
+    "dataset/cache/Animals-10_batch_size_16.pth": {
+      "sha256": "cd47ee52cd28b29a9923b781e348be8daa8357f093f873421017d889a02d8b12",
+      "bytes": 393225
+    },
+    "dataset/cache/Animals-10_batch_size_64.pth": {
+      "sha256": "b2cde3e626f4348fab253ed1525e07facfad8ef5d4d1a726c316d77282d8188d",
+      "bytes": 393225
+    },
+    "dataset/cache/Animals-10_dropout_0.0.pth": {
+      "sha256": "e2471f39029233f171aeb4fb664fb326c9fd6f9a38080a3c042bed935c5bab39",
+      "bytes": 393149
+    },
+    "dataset/cache/Animals-10_dropout_0.3.pth": {
+      "sha256": "0e59204bafd1f26235c38be7c055d2c9e0feb2569cce8b51b94679651552b73d",
+      "bytes": 393149
+    },
+    "dataset/cache/Animals-10_epochs_10.pth": {
+      "sha256": "f02cbca58a090fad8c3fedca763b9fd0d3442c603e62adebac8dc305af47a6b6",
+      "bytes": 393009
+    },
+    "dataset/cache/Animals-10_epochs_40.pth": {
+      "sha256": "d7b3e61ca3359b01ff4cf005650ac8f0e5c442623f2d860c50d76e836c20e2d5",
+      "bytes": 393009
+    },
+    "dataset/cache/Animals-10_hidden_size_20.pth": {
+      "sha256": "e80b20660582267d4efddc1eda8e0a069a23a4b70dcfee6fd20cee4d29b0dcd9",
+      "bytes": 361647
+    },
+    "dataset/cache/Animals-10_hidden_size_80.pth": {
+      "sha256": "dac48452452ff1b0bfa66a533e19583886c5d400d5d217926c849a68820bc8b8",
+      "bytes": 456495
+    },
+    "dataset/cache/Animals-10_learning_rate_0.0001.pth": {
+      "sha256": "a013e7740f9c0f5a402c5b3bb7dff3cf74dbb7fb9ec853acaee1d0e834c08385",
+      "bytes": 393555
+    },
+    "dataset/cache/Animals-10_learning_rate_0.01.pth": {
+      "sha256": "b72638661893a5d74370003788221bfbf975a2bfcabae75027f47d526ce9cef8",
+      "bytes": 393415
+    },
+    "dataset/cache/Oxford-IIIT Pet_batch_size_16.pth": {
+      "sha256": "3d7eadc16a798ca1d72571866d68afd910c3b61ddcdb19a3000f02f8d12d4270",
+      "bytes": 393415
+    },
+    "dataset/cache/Oxford-IIIT Pet_batch_size_64.pth": {
+      "sha256": "3115793d2724d5fb3045c280468d8d863e494c399889878d8add16c1fa14abea",
+      "bytes": 393415
+    },
+    "dataset/cache/Oxford-IIIT Pet_dropout_0.0.pth": {
+      "sha256": "8d822aefad9cd150de272432584a8b5a25c330665f2c1de5767025ccbf0a033b",
+      "bytes": 393339
+    },
+    "dataset/cache/Oxford-IIIT Pet_dropout_0.3.pth": {
+      "sha256": "b2c76fd0ff2592bc25b52a3f87038fb96e1b2cb9fcfb7a7b1a5085e9829fee0c",
+      "bytes": 393339
+    },
+    "dataset/cache/Oxford-IIIT Pet_epochs_10.pth": {
+      "sha256": "4861cf697f7a6f3f5205089bd048f83994f26bbe9837538feae60354382b1471",
+      "bytes": 393263
+    },
+    "dataset/cache/Oxford-IIIT Pet_epochs_40.pth": {
+      "sha256": "11c169f25c2f6e537bfda8455234cbcfd9ae9896bba52145f9797090c9c57319",
+      "bytes": 393263
+    },
+    "dataset/cache/Oxford-IIIT Pet_hidden_size_20.pth": {
+      "sha256": "80eea7de59c4376a7c581f3f6afca6d4b6b181bee76a6b04b21ca8470bb96cd6",
+      "bytes": 361837
+    },
+    "dataset/cache/Oxford-IIIT Pet_hidden_size_80.pth": {
+      "sha256": "8fd2ec38382f9f5ffa0c94940e203fd7cf7d33e86b543ab09d5fbe261dde6ba7",
+      "bytes": 456685
+    },
+    "dataset/cache/Oxford-IIIT Pet_learning_rate_0.0001.pth": {
+      "sha256": "6caeac06373992895f6a75f5a2862de037a1a239fb26a9a3f55844381faeb22e",
+      "bytes": 393745
+    },
+    "dataset/cache/Oxford-IIIT Pet_learning_rate_0.01.pth": {
+      "sha256": "a23ca31d70eb15e39d753bd5d28aa18ed19cbd43197ac6b31b56197534c8dce3",
+      "bytes": 393669
+    },
+    "dataset/cache/animals10_cnn_baseline.pth": {
+      "sha256": "2397455b3be2264cd33ff8fe1ddfd885009d93ecfac852b0b32cc8c555ddc623",
+      "bytes": 393149
+    },
+    "dataset/cache/animals10_test.pkl": {
+      "sha256": "a173f4a75d8e85796b74e6cf119590a9ffc004735905dd8a8edfa5177b5d480a",
+      "bytes": 311822553
+    },
+    "dataset/cache/animals10_train.pkl": {
+      "sha256": "e331a7e15521cbeaaa6054d4d817f648879c788f79d3ea0693109f03de791805",
+      "bytes": 266083347
+    },
+    "dataset/cache/animals10_val.pkl": {
+      "sha256": "3e286547869f8f0cada18370cc1677fd9a0ddabc82f2f97487a94c2de58b2371",
+      "bytes": 96592788
+    },
+    "dataset/cache/pets_cnn_baseline.pth": {
+      "sha256": "c344e183d437b97fe4fcfe5d4937637ce4ab75c3f7b1266b37ce6ade09768c4e",
+      "bytes": 392895
+    },
+    "dataset/cache/pets_test.pkl": {
+      "sha256": "c61cecaabc0bad4f349c869181145d42e44fd7a5af05999735dda8790b918596",
+      "bytes": 366541018
+    },
+    "dataset/cache/pets_train.pkl": {
+      "sha256": "ccff575d4e15a146c76b82c7d24c5497c79fbe31d72c0fe7a6a586c341bf2ca1",
+      "bytes": 270012989
+    },
+    "dataset/cache/pets_val.pkl": {
+      "sha256": "16a95c6323c8dab23342b97f509db359a6e3e51da645ea9f4755135e99562796",
+      "bytes": 67290548
+    }
+  },
+  "original_notebooks": {
+    "notebooks/cnn_baseline.ipynb": {
+      "sha256": "0fc490a9d3bf5998aabde5471f8381f05e6f3ea075dcfe50445b09c77f93c4fa",
+      "code_lines": 1448,
+      "markdown_cells": 2
+    },
+    "notebooks/dataset_exploration.ipynb": {
+      "sha256": "c2acd5b8e6457b379c8fea62eb1c9c5919d790ee624640089cee934928c18413",
+      "code_lines": 333,
+      "markdown_cells": 2
+    },
+    "notebooks/dataset_preparation.ipynb": {
+      "sha256": "f66578ff2f217992c956388263a47fef1839c8ee128f237d4091381b4ed0f55d",
+      "code_lines": 257,
+      "markdown_cells": 7
+    },
+    "notebooks/tradcv_cnn_comparison.ipynb": {
+      "sha256": "1754ee0826cab723668c8070785975e7de98991eb58c76d235d5cf28a87b0f7f",
+      "code_lines": 703,
+      "markdown_cells": 0
+    },
+    "notebooks/traditional_cv.ipynb": {
+      "sha256": "150a1814fba471da4a18b8f58449709449bf1ae34a4e99da36b8902e5ad38f5c",
+      "code_lines": 402,
+      "markdown_cells": 8
+    },
+    "notebooks/traditional_cv_experiment.ipynb": {
+      "sha256": "a4449e72c1338736374572cd24af9cfb6c231cbce423e8478bbdb124cc8ea56c",
+      "code_lines": 667,
+      "markdown_cells": 4
+    }
+  },
+  "recorded_results": {
+    "traditional_best_configurations.csv": [
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.38421052631578945",
+        "precision": "0.38863276050313333",
+        "recall": "0.38421052631578945",
+        "f1": "0.3764953896026359",
+        "training_time": "0.038252958096563816",
+        "dataset": "Animals-10",
+        "experiment": "vocabulary_size",
+        "k": "100"
+      },
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.4473684210526316",
+        "precision": "0.4786030506787002",
+        "recall": "0.4473684210526316",
+        "f1": "0.44737962666755243",
+        "training_time": "0.05974712502211332",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "vocabulary_size",
+        "k": "200"
+      }
+    ],
+    "traditional_test_results.csv": [
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.319",
+        "precision": "0.3352829618736607",
+        "recall": "0.31900000000000006",
+        "f1": "0.3225176426247532",
+        "training_time": "0.05067933304235339",
+        "dataset": "Animals-10",
+        "k": "100",
+        "split": "test"
+      },
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.329",
+        "precision": "0.3348468262399261",
+        "recall": "0.32899999999999996",
+        "f1": "0.32874855288678695",
+        "training_time": "0.07901008310727775",
+        "dataset": "Oxford-IIIT Pet",
+        "k": "200",
+        "split": "test"
+      }
+    ],
+    "cnn_best_configurations.csv": [
+      {
+        "dataset": "Animals-10",
+        "experiment": "epochs_40",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "40",
+        "best_epoch": "24",
+        "accuracy": "0.4473684210526316",
+        "precision": "0.4603449246831599",
+        "recall": "0.4473684210526315",
+        "f1": "0.4489686856674945",
+        "training_time": "82.46015520812944"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "epochs_40",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "40",
+        "best_epoch": "31",
+        "accuracy": "0.5210526315789473",
+        "precision": "0.5715093354223788",
+        "recall": "0.5210526315789473",
+        "f1": "0.5198568159437724",
+        "training_time": "119.46496383403428"
+      }
+    ],
+    "cnn_test_results.csv": [
+      {
+        "dataset": "Animals-10",
+        "method": "CNN",
+        "accuracy": "0.448",
+        "precision": "0.4603394266742386",
+        "recall": "0.44800000000000006",
+        "f1": "0.4483629085834985",
+        "loss": "1.5709660949707032"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "method": "CNN",
+        "accuracy": "0.457",
+        "precision": "0.464604937787076",
+        "recall": "0.45699999999999996",
+        "f1": "0.4500926379023754",
+        "loss": "1.7503199806213379"
+      }
+    ]
+  },
+  "split_label_order": {
+    "animals10": [
+      "dog",
+      "horse",
+      "elephant",
+      "butterfly",
+      "chicken",
+      "cat",
+      "cow",
+      "sheep",
+      "spider",
+      "squirrel"
+    ],
+    "oxford-IIIt": [
+      "shiba_inu",
+      "pug",
+      "samoyed",
+      "beagle",
+      "chihuahua",
+      "Sphynx",
+      "British_Shorthair",
+      "Bengal",
+      "Maine_Coon",
+      "Siamese"
+    ]
+  },
+  "experiment_rows": {
+    "traditional_hyperparameter_results.csv": [
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.3473684210526316",
+        "precision": "0.3596879345699672",
+        "recall": "0.3473684210526316",
+        "f1": "0.34340526489975415",
+        "training_time": "0.029632166028022766",
+        "dataset": "Animals-10",
+        "experiment": "vocabulary_size",
+        "k": "50"
+      },
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.38421052631578945",
+        "precision": "0.38863276050313333",
+        "recall": "0.38421052631578945",
+        "f1": "0.3764953896026359",
+        "training_time": "0.038252958096563816",
+        "dataset": "Animals-10",
+        "experiment": "vocabulary_size",
+        "k": "100"
+      },
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.38421052631578945",
+        "precision": "0.37454948182747044",
+        "recall": "0.38421052631578945",
+        "f1": "0.3729771864771865",
+        "training_time": "0.061351916985586286",
+        "dataset": "Animals-10",
+        "experiment": "vocabulary_size",
+        "k": "200"
+      },
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.3631578947368421",
+        "precision": "0.3748965818211342",
+        "recall": "0.36315789473684207",
+        "f1": "0.3640363620547953",
+        "training_time": "0.02531441580504179",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "vocabulary_size",
+        "k": "50"
+      },
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.38421052631578945",
+        "precision": "0.38515230684348334",
+        "recall": "0.38421052631578945",
+        "f1": "0.3821473966595918",
+        "training_time": "0.03893712512217462",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "vocabulary_size",
+        "k": "100"
+      },
+      {
+        "C": "1.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.4473684210526316",
+        "precision": "0.4786030506787002",
+        "recall": "0.4473684210526316",
+        "f1": "0.44737962666755243",
+        "training_time": "0.05974712502211332",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "vocabulary_size",
+        "k": "200"
+      },
+      {
+        "C": "0.1",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.2736842105263158",
+        "precision": "0.33926347247662203",
+        "recall": "0.2736842105263158",
+        "f1": "0.268779321787421",
+        "training_time": "0.048011041013523936",
+        "dataset": "Animals-10",
+        "experiment": "svm_regularisation",
+        "k": "100"
+      },
+      {
+        "C": "10.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.3157894736842105",
+        "precision": "0.31714596652057947",
+        "recall": "0.3157894736842105",
+        "f1": "0.314597580425565",
+        "training_time": "0.04548137495294213",
+        "dataset": "Animals-10",
+        "experiment": "svm_regularisation",
+        "k": "100"
+      },
+      {
+        "C": "0.1",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.30526315789473685",
+        "precision": "0.3705112596334458",
+        "recall": "0.30526315789473685",
+        "f1": "0.28260915547261234",
+        "training_time": "0.037065957905724645",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "svm_regularisation",
+        "k": "100"
+      },
+      {
+        "C": "10.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.4105263157894737",
+        "precision": "0.4179842322130988",
+        "recall": "0.41052631578947374",
+        "f1": "0.4123940619404656",
+        "training_time": "0.045426332857459784",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "svm_regularisation",
+        "k": "100"
+      },
+      {
+        "C": "1.0",
+        "kernel": "linear",
+        "gamma": "scale",
+        "accuracy": "0.20526315789473684",
+        "precision": "0.31095541549953315",
+        "recall": "0.20526315789473681",
+        "f1": "0.16553417200130766",
+        "training_time": "0.046616083942353725",
+        "dataset": "Animals-10",
+        "experiment": "svm_kernel",
+        "k": "100"
+      },
+      {
+        "C": "1.0",
+        "kernel": "poly",
+        "gamma": "scale",
+        "accuracy": "0.34210526315789475",
+        "precision": "0.3527628289584811",
+        "recall": "0.3421052631578948",
+        "f1": "0.33973001274705783",
+        "training_time": "0.038828291930258274",
+        "dataset": "Animals-10",
+        "experiment": "svm_kernel",
+        "k": "100"
+      },
+      {
+        "C": "1.0",
+        "kernel": "linear",
+        "gamma": "scale",
+        "accuracy": "0.23157894736842105",
+        "precision": "0.15838252863869565",
+        "recall": "0.23157894736842105",
+        "f1": "0.1719630170977939",
+        "training_time": "0.03450087504461408",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "svm_kernel",
+        "k": "100"
+      },
+      {
+        "C": "1.0",
+        "kernel": "poly",
+        "gamma": "scale",
+        "accuracy": "0.4052631578947368",
+        "precision": "0.39956349904862487",
+        "recall": "0.4052631578947368",
+        "f1": "0.39951671477730627",
+        "training_time": "0.03960991697385907",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "svm_kernel",
+        "k": "100"
+      },
+      {
+        "C": "10.0",
+        "kernel": "rbf",
+        "gamma": "scale",
+        "accuracy": "0.41578947368421054",
+        "precision": "0.43923312407967136",
+        "recall": "0.41578947368421043",
+        "f1": "0.42080071762998594",
+        "training_time": "0.0800823331810534",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "combined",
+        "k": "200"
+      },
+      {
+        "C": "1.0",
+        "kernel": "poly",
+        "gamma": "scale",
+        "accuracy": "0.42105263157894735",
+        "precision": "0.4294214445685034",
+        "recall": "0.42105263157894735",
+        "f1": "0.41503330356271534",
+        "training_time": "0.06139191705733538",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "combined",
+        "k": "200"
+      },
+      {
+        "C": "10.0",
+        "kernel": "poly",
+        "gamma": "scale",
+        "accuracy": "0.3526315789473684",
+        "precision": "0.35217404868703833",
+        "recall": "0.35263157894736835",
+        "f1": "0.34909608847352824",
+        "training_time": "0.04383141687139869",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "combined",
+        "k": "100"
+      },
+      {
+        "C": "10.0",
+        "kernel": "poly",
+        "gamma": "scale",
+        "accuracy": "0.38421052631578945",
+        "precision": "0.3868155537273184",
+        "recall": "0.38421052631578945",
+        "f1": "0.3819791484425631",
+        "training_time": "0.06503670895472169",
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "combined",
+        "k": "200"
+      }
+    ],
+    "cnn_hyperparameter_results.csv": [
+      {
+        "dataset": "Animals-10",
+        "experiment": "baseline",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "17",
+        "accuracy": "0.4421052631578947",
+        "precision": "0.45415622098978553",
+        "recall": "0.44210526315789467",
+        "f1": "0.44103683135058197",
+        "training_time": "44.8586618329864"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "baseline",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.47368421052631576",
+        "precision": "0.49422647527910685",
+        "recall": "0.47368421052631576",
+        "f1": "0.4716153884430419",
+        "training_time": "62.16098991595209"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "learning_rate_0.0001",
+        "learning_rate": "0.0001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.23684210526315788",
+        "precision": "0.2636525135700548",
+        "recall": "0.23684210526315788",
+        "f1": "0.23283509030391164",
+        "training_time": "42.838357999920845"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "learning_rate_0.01",
+        "learning_rate": "0.01",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "19",
+        "accuracy": "0.29473684210526313",
+        "precision": "0.32765384125678243",
+        "recall": "0.29473684210526313",
+        "f1": "0.28273645442720796",
+        "training_time": "40.760853291954845"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "learning_rate_0.0001",
+        "learning_rate": "0.0001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "19",
+        "accuracy": "0.24210526315789474",
+        "precision": "0.25850311092416356",
+        "recall": "0.24210526315789474",
+        "f1": "0.2287319863877398",
+        "training_time": "60.24119391711429"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "learning_rate_0.01",
+        "learning_rate": "0.01",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "16",
+        "accuracy": "0.3",
+        "precision": "0.399935885370668",
+        "recall": "0.3",
+        "f1": "0.27639360639360633",
+        "training_time": "61.816535791847855"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "hidden_size_20",
+        "learning_rate": "0.001",
+        "hidden_size": "20",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.3684210526315789",
+        "precision": "0.43047317427154885",
+        "recall": "0.36842105263157887",
+        "f1": "0.36196650063534186",
+        "training_time": "45.0611362089403"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "hidden_size_80",
+        "learning_rate": "0.001",
+        "hidden_size": "80",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "18",
+        "accuracy": "0.4105263157894737",
+        "precision": "0.4380568356374808",
+        "recall": "0.41052631578947363",
+        "f1": "0.40728732527713235",
+        "training_time": "43.04485054197721"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "hidden_size_20",
+        "learning_rate": "0.001",
+        "hidden_size": "20",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.4368421052631579",
+        "precision": "0.42406416189664276",
+        "recall": "0.43684210526315786",
+        "f1": "0.4134383668389363",
+        "training_time": "61.50794658390805"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "hidden_size_80",
+        "learning_rate": "0.001",
+        "hidden_size": "80",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.4631578947368421",
+        "precision": "0.4807529893677901",
+        "recall": "0.46315789473684205",
+        "f1": "0.4632882447000094",
+        "training_time": "61.202940833056346"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "dropout_0.0",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.0",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.42105263157894735",
+        "precision": "0.44700745075358084",
+        "recall": "0.42105263157894735",
+        "f1": "0.42033027971157877",
+        "training_time": "42.339015332981944"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "dropout_0.3",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.3",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.4",
+        "precision": "0.4076008202323992",
+        "recall": "0.4",
+        "f1": "0.3995187910223212",
+        "training_time": "41.223383208038285"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "dropout_0.0",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.0",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "17",
+        "accuracy": "0.4473684210526316",
+        "precision": "0.48374870878795384",
+        "recall": "0.4473684210526315",
+        "f1": "0.4471081585787468",
+        "training_time": "61.48242816608399"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "dropout_0.3",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.3",
+        "batch_size": "32",
+        "epochs": "20",
+        "best_epoch": "19",
+        "accuracy": "0.4631578947368421",
+        "precision": "0.484000024365878",
+        "recall": "0.46315789473684205",
+        "f1": "0.4431050339165819",
+        "training_time": "65.9285152500961"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "batch_size_16",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "16",
+        "epochs": "20",
+        "best_epoch": "17",
+        "accuracy": "0.4473684210526316",
+        "precision": "0.4656781635920007",
+        "recall": "0.4473684210526316",
+        "f1": "0.4364292046544288",
+        "training_time": "48.61793487495743"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "batch_size_64",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "64",
+        "epochs": "20",
+        "best_epoch": "12",
+        "accuracy": "0.3736842105263158",
+        "precision": "0.38013564213564216",
+        "recall": "0.37368421052631573",
+        "f1": "0.37216413692416844",
+        "training_time": "39.47306249989197"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "batch_size_16",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "16",
+        "epochs": "20",
+        "best_epoch": "19",
+        "accuracy": "0.47368421052631576",
+        "precision": "0.4732381554772447",
+        "recall": "0.47368421052631576",
+        "f1": "0.45646468793827977",
+        "training_time": "64.27290683309548"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "batch_size_64",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "64",
+        "epochs": "20",
+        "best_epoch": "20",
+        "accuracy": "0.4368421052631579",
+        "precision": "0.45756132412479156",
+        "recall": "0.43684210526315786",
+        "f1": "0.43652500660355126",
+        "training_time": "55.534909915877506"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "epochs_10",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "10",
+        "best_epoch": "9",
+        "accuracy": "0.3263157894736842",
+        "precision": "0.33674461703873465",
+        "recall": "0.32631578947368417",
+        "f1": "0.31901382214483753",
+        "training_time": "21.878503791987896"
+      },
+      {
+        "dataset": "Animals-10",
+        "experiment": "epochs_40",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "40",
+        "best_epoch": "24",
+        "accuracy": "0.4473684210526316",
+        "precision": "0.4603449246831599",
+        "recall": "0.4473684210526315",
+        "f1": "0.4489686856674945",
+        "training_time": "82.46015520812944"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "epochs_10",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "10",
+        "best_epoch": "10",
+        "accuracy": "0.4105263157894737",
+        "precision": "0.4150506138243384",
+        "recall": "0.41052631578947363",
+        "f1": "0.39777127758068787",
+        "training_time": "30.437466708943248"
+      },
+      {
+        "dataset": "Oxford-IIIT Pet",
+        "experiment": "epochs_40",
+        "learning_rate": "0.001",
+        "hidden_size": "40",
+        "dropout": "0.1",
+        "batch_size": "32",
+        "epochs": "40",
+        "best_epoch": "31",
+        "accuracy": "0.5210526315789473",
+        "precision": "0.5715093354223788",
+        "recall": "0.5210526315789473",
+        "f1": "0.5198568159437724",
+        "training_time": "119.46496383403428"
+      }
+    ]
+  }
+}
